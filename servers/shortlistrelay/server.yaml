@@ -1,0 +1,15 @@
+name: shortlistrelay
+type: remote
+meta:
+  category: business
+  tags:
+    - sales
+    - research
+    - remote
+about:
+  title: ShortlistRelay
+  description: Compare sales hiring, outsourcing and AI costs, shortlist agencies and draft introduction requests without sending them.
+  icon: https://shortlistrelay.com/assets/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://shortlistrelay.com/mcp
